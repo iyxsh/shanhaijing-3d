@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>山海经·灵怪图卷</title>
   <meta name="description" content="据《山海经》原文整理之代表异兽与神祇，Three.js 交互 3D 图文展示" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23a8352a'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23fbf5e7' font-family='serif'%3E山%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://miaoda.feishu.cn" />
   <link href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -46,11 +47,11 @@
       <button class="back-btn" id="backBtn" type="button">← 返回卷目</button>
       <div class="detail-layout">
         <div class="stage-panel">
+          <div class="detail-image" id="detailImage"></div>
           <div class="stage-wrap">
             <canvas id="stage3d"></canvas>
-            <div class="stage-hint">拖拽旋转 · 滚轮缩放</div>
+            <div class="stage-hint">意境舞台 · 拖拽旋转 · 滚轮缩放</div>
           </div>
-          <div class="detail-image" id="detailImage"></div>
         </div>
         <article class="info-panel" id="detailInfo"></article>
       </div>
