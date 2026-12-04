@@ -109,9 +109,23 @@ function renderDetail(entry) {
     videoBox.innerHTML = '<div class="video-empty">影像片段待补 · 预留本地压缩短视频位（单段 &lt; 20MB）</div>';
   }
 
-  // 重建 3D 场景
+  // 重建 3D 场景（WebGL 不可用时降级为提示，避免静默空白）
   if (stage) { stage.dispose(); stage = null; }
-  stage = createStage(canvas, entry.model);
+  try {
+    stage = createStage(canvas, entry.model);
+  } catch (err) {
+    console.error('3D 场景初始化失败：', err);
+    const wrap = document.querySelector('.stage-wrap');
+    if (wrap && !wrap.querySelector('.gl-fallback')) {
+      const tip = document.createElement('div');
+      tip.className = 'image-placeholder gl-fallback';
+      tip.style.position = 'absolute';
+      tip.style.inset = '0';
+      tip.style.color = 'rgba(255,255,255,.75)';
+      tip.textContent = '当前环境不支持 WebGL，3D 场景未能加载；请在桌面或手机浏览器中查看。';
+      wrap.appendChild(tip);
+    }
+  }
 }
 
 /* ---------- 路由 ---------- */
