@@ -4,8 +4,8 @@
 
 ## 在线访问
 
-> 仓库开启 Pages 后，访问地址形如：
-> `https://<你的GitHub用户名>.github.io/shanhaijing-3d/`
+- 仓库：https://github.com/iyxsh/shanhaijing-3d
+- 站点：https://iyxsh.github.io/shanhaijing-3d/
 
 ## 内容收录（首批 12 则）
 
