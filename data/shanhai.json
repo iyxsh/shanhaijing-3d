@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "山海经·灵怪图卷",
+    "subtitle": "据《山海经》十八卷整理之代表异兽与神祇",
+    "source": "《山海经》（晋·郭璞传），山经五卷、海外经四卷、海内经四卷、大荒经五卷",
+    "note": "原文为古籍通行文本，白话释义为辅助解读；3D 为基于文献意象的风格化低模再创作，非考古复原。"
+  },
+  "categories": [
+    { "key": "shanjing", "name": "山经", "desc": "五藏山经，记山川鸟兽草木" },
+    { "key": "haiwai", "name": "海外经", "desc": "海外诸国异人异物与神话片断" },
+    { "key": "hainei", "name": "海内经", "desc": "海内神奇事物、邦国与世系" },
+    { "key": "dahuang", "name": "大荒经", "desc": "大荒四方及帝俊、黄帝神话" }
+  ],
+  "entries": [
+    {
+      "id": "jiuweihu",
+      "name": "九尾狐",
+      "alias": "青丘之兽",
+      "classic": "南山经·青丘之山",
+      "category": "shanjing",
+      "tags": ["兽", "狐", "九尾"],
+      "original": "又东三百里，曰青丘之山，其阳多玉，其阴多青雘。有兽焉，其状如狐而九尾，其音如婴儿，能食人；食者不蛊。",
+      "translation": "再往东三百里有座青丘山，山南多产玉，山北多产青雘颜料。山中有一种野兽，身形像狐狸，长着九条尾巴，叫声如同婴儿啼哭，能吃人；人若吃了它的肉，便可不受妖邪蛊惑。",
+      "model": {
+        "type": "beast",
+        "bodyColor": "#b8865a",
+        "accentColor": "#8a5a34",
+        "features": ["legs:4", "tail:9", "ears:2"]
+      },
+      "image": "assets/img/jiuweihu.webp",
+      "video": "",
+      "desc": "青丘山的瑞兽与妖兽，九尾是其最显著的标识，后世演化为先秦祥瑞与志怪意象的双重符号。"
+    },
+    {
+      "id": "jingwei",
+      "name": "精卫",
+      "alias": "女娃",
+      "classic": "北山经·发鸠之山",
+      "category": "shanjing",
+      "tags": ["鸟", "衔石填海", "不屈"],
+      "original": "发鸠之山，其上多柘木。有鸟焉，其状如乌，文首、白喙、赤足，名曰精卫，其鸣自詨。是炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
+      "translation": "发鸠山上长着很多柘树。林中有一种鸟，外形像乌鸦，头有花纹、白嘴壳、红脚爪，名叫精卫，叫声便是它自己的名字。它本是炎帝的小女儿女娃，在东海游玩时溺水身亡，魂灵化为精卫，常衔西山上的树枝石子，用来填塞东海。",
+      "model": {
+        "type": "bird",
+        "bodyColor": "#3a3a3a",
+        "accentColor": "#c0392b",
+        "features": ["wings:2", "legs:2", "beak:1"]
+      },
+      "image": "assets/img/jingwei.webp",
+      "video": "",
+      "desc": "上古最知名的不屈意象之一：以微末之身对抗浩荡东海，象征坚韧与抗争精神。"
+    },
+    {
+      "id": "xingtian",
+      "name": "刑天",
+      "alias": "形天",
+      "classic": "海外西经",
+      "category": "haiwai",
+      "tags": ["神人", "干戚之舞", "抗争"],
+      "original": "刑天与帝争神，帝断其首，葬之常羊之山。乃以乳为目，以脐为口，操干戚以舞。",
+      "translation": "刑天与天帝争夺神位，天帝砍断他的头颅，葬在常羊山。刑天便以双乳为眼睛，以肚脐为嘴巴，一手持盾、一手挥斧，继续舞动干戚作战。",
+      "model": {
+        "type": "humanoid",
+        "bodyColor": "#7d8a99",
+        "accentColor": "#5a4632",
+        "features": ["arms:2", "legs:2", "shield:1", "axe:1"]
+      },
+      "image": "assets/img/xingtian.webp",
+      "video": "",
+      "desc": "无头而不屈的战神，陶渊明诗云「刑天舞干戚，猛志固常在」，是反抗精神的经典符号。"
+    },
+    {
+      "id": "zhulong",
+      "name": "烛龙",
+      "alias": "烛阴",
+      "classic": "大荒北经·钟山",
+      "category": "dahuang",
+      "tags": ["龙神", "人面蛇身", "司昼夜"],
+      "original": "钟山之神，名曰烛阴，视为昼，瞑为夜，吹为冬，呼为夏，不饮，不食，不息；息为风。身长千里。其为物，人面，蛇身，赤色。",
+      "translation": "钟山的山神名叫烛阴：睁眼便是白天，闭眼便是黑夜；吹气成冬，呼气成夏；不饮不食也不呼吸，一呼吸便化作风。身形长达千里，长着人的面孔、蛇的身躯，通体赤红。",
+      "model": {
+        "type": "serpent",
+        "bodyColor": "#b33a2b",
+        "accentColor": "#7a1f16",
+        "features": ["coil:3", "head:1"]
+      },
+      "image": "assets/img/zhulong.webp",
+      "video": "",
+      "desc": "掌控昼夜四季的创世级龙神，人面蛇身、通体赤红，体量与神力都接近自然法则本身。"
+    },
+    {
+      "id": "kuafu",
+      "name": "夸父",
+      "alias": "夸父氏",
+      "classic": "海外北经",
+      "category": "haiwai",
+      "tags": ["神人", "逐日", "邓林"],
+      "original": "夸父与日逐走，入日；渴，欲得饮，饮于河、渭；河、渭不足，北饮大泽。未至，道渴而死。弃其杖，化为邓林。",
+      "translation": "夸父追赶太阳，一直追到日光之下；他口渴难耐，先喝干了黄河与渭水，仍不够，又往北去喝大泽的水。还没赶到，就在半路渴死。他抛下的手杖，化作一片茂密的邓林。",
+      "model": {
+        "type": "humanoid",
+        "bodyColor": "#8a7a5a",
+        "accentColor": "#4a3f28",
+        "features": ["arms:2", "legs:2", "staff:1"]
+      },
+      "image": "assets/img/kuafu.webp",
+      "video": "",
+      "desc": "与太阳赛跑的巨人，道渴而死、杖化邓林，是上古英雄神话中悲壮而壮阔的一例。"
+    },
+    {
+      "id": "bifang",
+      "name": "毕方",
+      "alias": "火鸟",
+      "classic": "西山经·章莪之山",
+      "category": "shanjing",
+      "tags": ["鸟", "一足", "火兆"],
+      "original": "有鸟焉，其状如鹤，一足，赤文青质而白喙，名曰毕方，其鸣自叫也，见则其邑有讹火。",
+      "translation": "山中有一种鸟，外形像鹤，只长一只脚，青色身子上带红色斑纹、白色嘴壳，名叫毕方，叫声就是自己的名字。它一出现，当地城邑便会发生怪异的火灾。",
+      "model": {
+        "type": "bird",
+        "bodyColor": "#2f6b4f",
+        "accentColor": "#c0392b",
+        "features": ["wings:2", "legs:1", "beak:1"]
+      },
+      "image": "assets/img/bifang.webp",
+      "video": "",
+      "desc": "独脚火鸟，青身赤纹，被视为火灾的预兆，常在古神话与后世志怪中以火精形象出现。"
+    },
+    {
+      "id": "luwu",
+      "name": "陆吾",
+      "alias": "肩吾",
+      "classic": "西山经·昆仑之丘",
+      "category": "shanjing",
+      "tags": ["神兽", "虎身九尾", "守昆仑"],
+      "original": "昆仑之丘，是实惟帝之下都……有神焉，其状如虎而九尾，人面而虎爪，名曰陆吾。",
+      "translation": "昆仑山丘正是天帝在下界的都城。山中有一种神兽，身形像老虎，长着九条尾巴，有人的面孔和老虎的利爪，名叫陆吾。",
+      "model": {
+        "type": "beast",
+        "bodyColor": "#6b563e",
+        "accentColor": "#3f3222",
+        "features": ["legs:4", "tail:9", "claws:4"]
+      },
+      "image": "assets/img/luwu.webp",
+      "video": "",
+      "desc": "镇守天帝下都昆仑丘的守护神兽，虎身九尾、人面虎爪，司职天界园囿与山川。"
+    },
+    {
+      "id": "xiwangmu",
+      "name": "西王母",
+      "alias": "金母",
+      "classic": "西山经·玉山",
+      "category": "shanjing",
+      "tags": ["神祇", "豹尾虎齿", "蓬发戴胜"],
+      "original": "玉山，是西王母所居也。西王母其状如人，豹尾虎齿而善啸，蓬发戴胜，是司天之厉及五残。",
+      "translation": "玉山是西王母居住的地方。西王母身形像人，却长着豹子的尾巴、老虎的牙齿，善于长啸，蓬乱的头发上戴着玉胜，主管上天的灾厉与五种刑残之气。",
+      "model": {
+        "type": "humanoid",
+        "bodyColor": "#7a6a55",
+        "accentColor": "#3d3327",
+        "features": ["arms:2", "legs:2", "tail:1", "crown:1"]
+      },
+      "image": "assets/img/xiwangmu.webp",
+      "video": "",
+      "desc": "早期神话中半人半兽的凶神形象，后世逐渐演变为女仙之首的王母娘娘，形象演变跨度极大。"
+    },
+    {
+      "id": "dijiang",
+      "name": "帝江",
+      "alias": "混沌",
+      "classic": "西山经·天山",
+      "category": "shanjing",
+      "tags": ["神", "无面目", "六足四翼"],
+      "original": "天山……有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。",
+      "translation": "天山上有一种神，形状像黄色布袋，颜色红如丹火，长着六只脚、四只翅膀，浑圆一团、没有面目，却懂得歌舞韵律，它就是帝江。",
+      "model": {
+        "type": "ball",
+        "bodyColor": "#c96a2b",
+        "accentColor": "#8a3f16",
+        "features": ["legs:6", "wings:4"]
+      },
+      "image": "assets/img/dijiang.webp",
+      "video": "",
+      "desc": "即「混沌」的原型之一：无面目的浑圆神物，六足四翼却通歌舞，与《庄子》浑沌寓言互为映照。"
+    },
+    {
+      "id": "kui",
+      "name": "夔牛",
+      "alias": "夔",
+      "classic": "大荒东经·流波山",
+      "category": "dahuang",
+      "tags": ["神兽", "一足", "雷兽"],
+      "original": "东海中有流波山，入海七千里。其上有兽，状如牛，苍身而无角，一足，出入水则必风雨，其光如日月，其声如雷，其名曰夔。",
+      "translation": "东海中有座流波山，深入海中七千里。山上有一种野兽，形状像牛，青灰色身子、没有角，只长一只脚，出入水时必定伴随风雨，身上光芒如日月，叫声如雷鸣，名字叫夔。",
+      "model": {
+        "type": "ox",
+        "bodyColor": "#5a6b7a",
+        "accentColor": "#33404a",
+        "features": ["legs:1", "horns:0"]
+      },
+      "image": "assets/img/kui.webp",
+      "video": "",
+      "desc": "独脚雷兽，出入携风雨、光如日月、声如雷霆；相传黄帝以其皮制鼓，以其骨为槌，威震天下。"
+    },
+    {
+      "id": "yinglong",
+      "name": "应龙",
+      "alias": "黄龙",
+      "classic": "大荒东经·凶犁土丘",
+      "category": "dahuang",
+      "tags": ["龙神", "有翼", "战神"],
+      "original": "大荒东北隅中，有山名曰凶犁土丘。应龙处南极，杀蚩尤与夸父，不得复上，故下数旱。",
+      "translation": "大荒的东北角有座凶犁土丘山。应龙住在最南端，曾斩杀蚩尤与夸父，因此再也没能升天；它在下界滞留，下界便时常发生干旱。",
+      "model": {
+        "type": "serpent",
+        "bodyColor": "#4a7a5a",
+        "accentColor": "#2c4a38",
+        "features": ["coil:3", "wings:2", "head:1"]
+      },
+      "image": "assets/img/yinglong.webp",
+      "video": "",
+      "desc": "长翅膀的龙神，助黄帝战蚩尤、杀夸父，是神话中的战神级角色；不能升天之后又成为布雨求旱的对象。"
+    },
+    {
+      "id": "xiangliu",
+      "name": "相柳",
+      "alias": "相繇",
+      "classic": "海外北经",
+      "category": "haiwai",
+      "tags": ["凶兽", "九首", "蛇身"],
+      "original": "相柳者，九首人面，蛇身而青。不敢北射，畏共工之台。",
+      "translation": "相柳长着九个脑袋，每个脑袋都是人的面孔，蛇一样的身子，通体青色。人们不敢向北边射箭，是因为畏惧共工的神台。",
+      "model": {
+        "type": "serpent",
+        "bodyColor": "#3f7a4a",
+        "accentColor": "#244a2c",
+        "features": ["heads:9", "coil:2"]
+      },
+      "image": "assets/img/xiangliu.webp",
+      "video": "",
+      "desc": "共工麾下的九首蛇身凶兽，所到之处沼泽腥臭、五谷不生；大禹治水时将其诛杀，是治水神话的重要对手。"
+    }
+  ]
+}
