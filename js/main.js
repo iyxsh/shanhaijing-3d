@@ -1,7 +1,7 @@
 import { createStage } from './scene.js';
 
-const data = window.SHANHAI_DATA;
-const entries = data.entries;
+let data = null;
+let entries = [];
 
 const $ = (sel) => document.querySelector(sel);
 const grid = $('#entryGrid');
@@ -137,6 +137,16 @@ $('#backBtn').addEventListener('click', () => { location.hash = '#/'; });
 window.addEventListener('hashchange', route);
 
 /* ---------- 初始化 ---------- */
-$('#heroDesc').textContent = data.meta.note;
-renderFilters();
-route();
+async function init() {
+  if (window.SHANHAI_DATA) {
+    data = window.SHANHAI_DATA;
+  } else {
+    const res = await fetch('data/shanhai.json');
+    data = await res.json();
+  }
+  entries = data.entries;
+  $('#heroDesc').textContent = data.meta.note;
+  renderFilters();
+  route();
+}
+init();
