@@ -3,13 +3,29 @@
     "title": "山海经·灵怪图卷",
     "subtitle": "据《山海经》十八卷整理之代表异兽与神祇",
     "source": "《山海经》（晋·郭璞传），山经五卷、海外经四卷、海内经四卷、大荒经五卷",
-    "note": "原文为古籍通行文本，白话释义为辅助解读；3D 为基于文献意象的风格化低模再创作，非考古复原。"
+    "note": "原文为古籍通行文本，白话释义为辅助解读；3D 为基于文献意象的意境氛围再创作，非考古复原。"
   },
   "categories": [
-    { "key": "shanjing", "name": "山经", "desc": "五藏山经，记山川鸟兽草木" },
-    { "key": "haiwai", "name": "海外经", "desc": "海外诸国异人异物与神话片断" },
-    { "key": "hainei", "name": "海内经", "desc": "海内神奇事物、邦国与世系" },
-    { "key": "dahuang", "name": "大荒经", "desc": "大荒四方及帝俊、黄帝神话" }
+    {
+      "key": "shanjing",
+      "name": "山经",
+      "desc": "五藏山经，记山川鸟兽草木"
+    },
+    {
+      "key": "haiwai",
+      "name": "海外经",
+      "desc": "海外诸国异人异物与神话片断"
+    },
+    {
+      "key": "hainei",
+      "name": "海内经",
+      "desc": "海内神奇事物、邦国与世系"
+    },
+    {
+      "key": "dahuang",
+      "name": "大荒经",
+      "desc": "大荒四方及帝俊、黄帝神话"
+    }
   ],
   "entries": [
     {
@@ -27,9 +43,15 @@
         "accentColor": "#8a5a34",
         "features": ["legs:4", "tail:9", "ears:2"]
       },
-      "image": "assets/img/jiuweihu.webp",
+      "image": "jiuweihu.webp",
       "video": "",
-      "desc": "青丘山的瑞兽与妖兽，九尾是其最显著的标识，后世演化为先秦祥瑞与志怪意象的双重符号。"
+      "desc": "青丘山的瑞兽与妖兽，九尾是其最显著的标识，后世演化为先秦祥瑞与志怪意象的双重符号。",
+      "atmosphere": {
+        "element": "earth",
+        "primary": "#8a6a4a",
+        "accent": "#c9a86a",
+        "glow": "#e8d9a0"
+      }
     },
     {
       "id": "jingwei",
@@ -46,9 +68,15 @@
         "accentColor": "#c0392b",
         "features": ["wings:2", "legs:2", "beak:1"]
       },
-      "image": "assets/img/jingwei.webp",
+      "image": "jingwei.webp",
       "video": "",
-      "desc": "上古最知名的不屈意象之一：以微末之身对抗浩荡东海，象征坚韧与抗争精神。"
+      "desc": "上古最知名的不屈意象之一：以微末之身对抗浩荡东海，象征坚韧与抗争精神。",
+      "atmosphere": {
+        "element": "water",
+        "primary": "#2f3238",
+        "accent": "#c0392b",
+        "glow": "#e88a7a"
+      }
     },
     {
       "id": "xingtian",
@@ -65,9 +93,15 @@
         "accentColor": "#5a4632",
         "features": ["arms:2", "legs:2", "shield:1", "axe:1"]
       },
-      "image": "assets/img/xingtian.webp",
+      "image": "xingtian.webp",
       "video": "",
-      "desc": "无头而不屈的战神，陶渊明诗云「刑天舞干戚，猛志固常在」，是反抗精神的经典符号。"
+      "desc": "无头而不屈的战神，陶渊明诗云「刑天舞干戚，猛志固常在」，是反抗精神的经典符号。",
+      "atmosphere": {
+        "element": "fire",
+        "primary": "#6b563e",
+        "accent": "#b33a2b",
+        "glow": "#e8a06a"
+      }
     },
     {
       "id": "zhulong",
@@ -84,9 +118,15 @@
         "accentColor": "#7a1f16",
         "features": ["coil:3", "head:1"]
       },
-      "image": "assets/img/zhulong.webp",
+      "image": "zhulong.webp",
       "video": "",
-      "desc": "掌控昼夜四季的创世级龙神，人面蛇身、通体赤红，体量与神力都接近自然法则本身。"
+      "desc": "掌控昼夜四季的创世级龙神，人面蛇身、通体赤红，体量与神力都接近自然法则本身。",
+      "atmosphere": {
+        "element": "fire",
+        "primary": "#7a1f16",
+        "accent": "#b33a2b",
+        "glow": "#ff8a5a"
+      }
     },
     {
       "id": "kuafu",
@@ -103,9 +143,15 @@
         "accentColor": "#4a3f28",
         "features": ["arms:2", "legs:2", "staff:1"]
       },
-      "image": "assets/img/kuafu.webp",
+      "image": "kuafu.webp",
       "video": "",
-      "desc": "与太阳赛跑的巨人，道渴而死、杖化邓林，是上古英雄神话中悲壮而壮阔的一例。"
+      "desc": "与太阳赛跑的巨人，道渴而死、杖化邓林，是上古英雄神话中悲壮而壮阔的一例。",
+      "atmosphere": {
+        "element": "light",
+        "primary": "#8a7a5a",
+        "accent": "#d98a3a",
+        "glow": "#ffd27a"
+      }
     },
     {
       "id": "bifang",
@@ -122,9 +168,15 @@
         "accentColor": "#c0392b",
         "features": ["wings:2", "legs:1", "beak:1"]
       },
-      "image": "assets/img/bifang.webp",
+      "image": "bifang.webp",
       "video": "",
-      "desc": "独脚火鸟，青身赤纹，被视为火灾的预兆，常在古神话与后世志怪中以火精形象出现。"
+      "desc": "独脚火鸟，青身赤纹，被视为火灾的预兆，常在古神话与后世志怪中以火精形象出现。",
+      "atmosphere": {
+        "element": "fire",
+        "primary": "#2f6b4f",
+        "accent": "#c0392b",
+        "glow": "#ff9a5a"
+      }
     },
     {
       "id": "luwu",
@@ -141,9 +193,15 @@
         "accentColor": "#3f3222",
         "features": ["legs:4", "tail:9", "claws:4"]
       },
-      "image": "assets/img/luwu.webp",
+      "image": "luwu.webp",
       "video": "",
-      "desc": "镇守天帝下都昆仑丘的守护神兽，虎身九尾、人面虎爪，司职天界园囿与山川。"
+      "desc": "镇守天帝下都昆仑丘的守护神兽，虎身九尾、人面虎爪，司职天界园囿与山川。",
+      "atmosphere": {
+        "element": "earth",
+        "primary": "#5a4632",
+        "accent": "#8a6a4a",
+        "glow": "#c9a86a"
+      }
     },
     {
       "id": "xiwangmu",
@@ -160,9 +218,15 @@
         "accentColor": "#3d3327",
         "features": ["arms:2", "legs:2", "tail:1", "crown:1"]
       },
-      "image": "assets/img/xiwangmu.webp",
+      "image": "xiwangmu.webp",
       "video": "",
-      "desc": "早期神话中半人半兽的凶神形象，后世逐渐演变为女仙之首的王母娘娘，形象演变跨度极大。"
+      "desc": "早期神话中半人半兽的凶神形象，后世逐渐演变为女仙之首的王母娘娘，形象演变跨度极大。",
+      "atmosphere": {
+        "element": "earth",
+        "primary": "#4a3f32",
+        "accent": "#7a6a55",
+        "glow": "#a8c98a"
+      }
     },
     {
       "id": "dijiang",
@@ -179,9 +243,15 @@
         "accentColor": "#8a3f16",
         "features": ["legs:6", "wings:4"]
       },
-      "image": "assets/img/dijiang.webp",
+      "image": "dijiang.webp",
       "video": "",
-      "desc": "即「混沌」的原型之一：无面目的浑圆神物，六足四翼却通歌舞，与《庄子》浑沌寓言互为映照。"
+      "desc": "即「混沌」的原型之一：无面目的浑圆神物，六足四翼却通歌舞，与《庄子》浑沌寓言互为映照。",
+      "atmosphere": {
+        "element": "fire",
+        "primary": "#c96a2b",
+        "accent": "#8a3f16",
+        "glow": "#ffb05a"
+      }
     },
     {
       "id": "kui",
@@ -198,9 +268,15 @@
         "accentColor": "#33404a",
         "features": ["legs:1", "horns:0"]
       },
-      "image": "assets/img/kui.webp",
+      "image": "kui.webp",
       "video": "",
-      "desc": "独脚雷兽，出入携风雨、光如日月、声如雷霆；相传黄帝以其皮制鼓，以其骨为槌，威震天下。"
+      "desc": "独脚雷兽，出入携风雨、光如日月、声如雷霆；相传黄帝以其皮制鼓，以其骨为槌，威震天下。",
+      "atmosphere": {
+        "element": "storm",
+        "primary": "#5a6b7a",
+        "accent": "#33404a",
+        "glow": "#9ad9e8"
+      }
     },
     {
       "id": "yinglong",
@@ -217,9 +293,15 @@
         "accentColor": "#2c4a38",
         "features": ["coil:3", "wings:2", "head:1"]
       },
-      "image": "assets/img/yinglong.webp",
+      "image": "yinglong.webp",
       "video": "",
-      "desc": "长翅膀的龙神，助黄帝战蚩尤、杀夸父，是神话中的战神级角色；不能升天之后又成为布雨求旱的对象。"
+      "desc": "长翅膀的龙神，助黄帝战蚩尤、杀夸父，是神话中的战神级角色；不能升天之后又成为布雨求旱的对象。",
+      "atmosphere": {
+        "element": "water",
+        "primary": "#3f7a6a",
+        "accent": "#2c4a38",
+        "glow": "#8ad9c0"
+      }
     },
     {
       "id": "xiangliu",
@@ -236,9 +318,15 @@
         "accentColor": "#244a2c",
         "features": ["heads:9", "coil:2"]
       },
-      "image": "assets/img/xiangliu.webp",
+      "image": "xiangliu.webp",
       "video": "",
-      "desc": "共工麾下的九首蛇身凶兽，所到之处沼泽腥臭、五谷不生；大禹治水时将其诛杀，是治水神话的重要对手。"
+      "desc": "共工麾下的九首蛇身凶兽，所到之处沼泽腥臭、五谷不生；大禹治水时将其诛杀，是治水神话的重要对手。",
+      "atmosphere": {
+        "element": "water",
+        "primary": "#2f6b3a",
+        "accent": "#244a2c",
+        "glow": "#7ac98a"
+      }
     }
   ]
 }
