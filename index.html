@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>山海经·灵怪图卷</title>
+  <meta name="description" content="据《山海经》原文整理之代表异兽与神祇，Three.js 交互 3D 图文展示" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://miaoda.feishu.cn" />
+  <link href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://fastly.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://fastly.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#/">
+        <span class="brand-seal">山</span>
+        <span class="brand-text">
+          <span class="brand-title">山海经·灵怪图卷</span>
+          <span class="brand-sub">十八卷 · 异兽神祇 · 交互 3D 展卷</span>
+        </span>
+      </a>
+      <nav class="filters" id="filterBar" aria-label="篇目分类筛选"></nav>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- 首页：卷目网格 -->
+    <section id="view-home" class="view">
+      <div class="hero">
+        <h1 class="hero-title">循山海之经，见上古灵怪</h1>
+        <p class="hero-desc" id="heroDesc"></p>
+      </div>
+      <div class="grid" id="entryGrid"></div>
+    </section>
+
+    <!-- 详情：3D + 图文 -->
+    <section id="view-detail" class="view hidden">
+      <button class="back-btn" id="backBtn" type="button">← 返回卷目</button>
+      <div class="detail-layout">
+        <div class="stage-panel">
+          <div class="stage-wrap">
+            <canvas id="stage3d"></canvas>
+            <div class="stage-hint">拖拽旋转 · 滚轮缩放</div>
+          </div>
+          <div class="detail-image" id="detailImage"></div>
+        </div>
+        <article class="info-panel" id="detailInfo"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p>素材为基于文献意象的风格化再创作，非考古复原；原文以《山海经》（晋·郭璞传）通行本为准。</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
