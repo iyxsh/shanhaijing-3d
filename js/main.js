@@ -34,12 +34,6 @@ function renderFilters() {
 }
 
 /* ---------- 首页卡片 ---------- */
-function cardVisual(entry) {
-  const c = entry.model.bodyColor;
-  const a = entry.model.accentColor;
-  return `linear-gradient(150deg, ${c}, ${a})`;
-}
-
 function renderHome() {
   const list = entries.filter((e) => currentFilter === 'all' || e.category === currentFilter);
   grid.innerHTML = '';
@@ -47,7 +41,9 @@ function renderHome() {
     const card = document.createElement('div');
     card.className = 'card';
     card.innerHTML = `
-      <div class="card-visual" style="background:${cardVisual(entry)}">${entry.name.charAt(0)}</div>
+      <div class="card-visual" style="background-image:url('${entry.image}')">
+        <span class="card-visual-name">${entry.name}</span>
+      </div>
       <div class="card-body">
         <div>
           <span class="card-name">${entry.name}</span>
@@ -92,10 +88,10 @@ function renderDetail(entry) {
     const img = new Image();
     img.alt = entry.name;
     img.onload = () => detailImage.appendChild(img);
-    img.onerror = () => { detailImage.innerHTML = '<div class="image-placeholder">配图待生成 · 3D 形象见左侧场景</div>'; };
+    img.onerror = () => { detailImage.innerHTML = '<div class="image-placeholder">配图待生成</div>'; };
     img.src = entry.image;
   } else {
-    detailImage.innerHTML = '<div class="image-placeholder">配图待生成 · 3D 形象见左侧场景</div>';
+    detailImage.innerHTML = '<div class="image-placeholder">配图待生成</div>';
   }
 
   // 视频
@@ -112,7 +108,7 @@ function renderDetail(entry) {
   // 重建 3D 场景（WebGL 不可用时降级为提示，避免静默空白）
   if (stage) { stage.dispose(); stage = null; }
   try {
-    stage = createStage(canvas, entry.model);
+    stage = createStage(canvas, entry);
   } catch (err) {
     console.error('3D 场景初始化失败：', err);
     const wrap = document.querySelector('.stage-wrap');
